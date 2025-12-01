@@ -1,0 +1,15 @@
+{
+  "id": "simple_fix",
+  "description": "Fix a simple indentation error in a python file.",
+  "input_files": {
+    "src/utils/dummy.py": "def hello():\nprint('Hello')"
+  },
+  "expectations": {
+    "file_exists": ["src/utils/dummy.py"],
+    "content_contains": ["    print('Hello')"]
+  },
+  "constraints": {
+    "language": "python",
+    "difficulty": "easy"
+  }
+}

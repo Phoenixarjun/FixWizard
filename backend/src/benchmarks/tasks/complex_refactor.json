@@ -1,0 +1,15 @@
+{
+  "id": "complex_refactor",
+  "description": "Refactor a monolithic function into a class with methods.",
+  "input_files": {
+    "src/utils/monolith.py": "def process_data(data):\n    # Validation\n    if not data: return\n    # Processing\n    result = data * 2\n    # Saving\n    print(f'Saved {result}')"
+  },
+  "expectations": {
+    "file_exists": ["src/utils/monolith.py"],
+    "content_contains": ["class DataProcessor", "def validate", "def process", "def save"]
+  },
+  "constraints": {
+    "language": "python",
+    "difficulty": "hard"
+  }
+}

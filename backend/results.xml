@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="4" skipped="0" tests="8" time="9.091" timestamp="2025-12-01T21:51:10.928603+05:30" hostname="Naresh-TUF"><testcase classname="tests.test_analyst" name="test_analyst_run" time="0.001"><error message="failed on setup with &quot;AttributeError: &lt;module 'src.agents.analyst' from 'D:\\Arjuns Work\\FixWizard\\backend\\src\\agents\\analyst.py'&gt; does not have the attribute 'read_file'&quot;">@pytest.fixture
+    def mock_read_file():
+&gt;       with patch('src.agents.analyst.read_file') as mock:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_analyst.py:16: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1467: in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;unittest.mock._patch object at 0x0000013DDD3638C0&gt;
+
+    def get_original(self):
+        target = self.getter()
+        name = self.attribute
+    
+        original = DEFAULT
+        local = False
+    
+        try:
+            original = target.__dict__[name]
+        except (AttributeError, KeyError):
+            original = getattr(target, name, DEFAULT)
+        else:
+            local = True
+    
+        if name in _builtins and isinstance(target, ModuleType):
+            self.create = True
+    
+        if not self.create and original is DEFAULT:
+&gt;           raise AttributeError(
+                "%s does not have the attribute %r" % (target, name)
+            )
+E           AttributeError: &lt;module 'src.agents.analyst' from 'D:\\Arjuns Work\\FixWizard\\backend\\src\\agents\\analyst.py'&gt; does not have the attribute 'read_file'
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1437: AttributeError</error></testcase><testcase classname="tests.test_coder" name="test_coder_run" time="0.002"><failure message="TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'">mock_llm = &lt;MagicMock name='get_llm()' id='1365216401104'&gt;
+mock_file_ops = (&lt;MagicMock name='read_file' id='1365216412640'&gt;, &lt;MagicMock name='write_file' id='1365216416480'&gt;)
+mock_faiss = &lt;MagicMock name='FAISSStore' id='1365216420320'&gt;
+
+    def test_coder_run(mock_llm, mock_file_ops, mock_faiss):
+        coder = Coder()
+&gt;       state = AgentState(
+            user_request="Fix the bug",
+            relevant_files=["src/main.py"],
+            plan="Plan",
+            analysis="Analysis",
+            iterations=0
+        )
+E       TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'
+
+tests\test_coder.py:28: TypeError</failure></testcase><testcase classname="tests.test_faiss" name="test_faiss_add_search" time="0.001"><error message="failed on setup with &quot;AttributeError: &lt;module 'src.memory.faiss_store' from 'D:\\Arjuns Work\\FixWizard\\backend\\src\\memory\\faiss_store.py'&gt; does not have the attribute 'OpenAIEmbeddings'&quot;">@pytest.fixture
+    def mock_embeddings():
+&gt;       with patch('src.memory.faiss_store.OpenAIEmbeddings') as mock:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_faiss.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1467: in __enter__
+    original, local = self.get_original()
+                      ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;unittest.mock._patch object at 0x0000013DDD80B3B0&gt;
+
+    def get_original(self):
+        target = self.getter()
+        name = self.attribute
+    
+        original = DEFAULT
+        local = False
+    
+        try:
+            original = target.__dict__[name]
+        except (AttributeError, KeyError):
+            original = getattr(target, name, DEFAULT)
+        else:
+            local = True
+    
+        if name in _builtins and isinstance(target, ModuleType):
+            self.create = True
+    
+        if not self.create and original is DEFAULT:
+&gt;           raise AttributeError(
+                "%s does not have the attribute %r" % (target, name)
+            )
+E           AttributeError: &lt;module 'src.memory.faiss_store' from 'D:\\Arjuns Work\\FixWizard\\backend\\src\\memory\\faiss_store.py'&gt; does not have the attribute 'OpenAIEmbeddings'
+
+C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\unittest\mock.py:1437: AttributeError</error></testcase><testcase classname="tests.test_model_selector" name="test_get_llm" time="0.897" /><testcase classname="tests.test_planner" name="test_planner_initialization" time="0.002" /><testcase classname="tests.test_planner" name="test_planner_run" time="0.002"><failure message="TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'">mock_llm = &lt;MagicMock name='get_llm()' id='1365222245248'&gt;
+
+    def test_planner_run(mock_llm):
+        planner = Planner()
+&gt;       state = AgentState(
+            user_request="Fix the bug",
+            relevant_files=["src/main.py"],
+            iterations=0
+        )
+E       TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'
+
+tests\test_planner.py:20: TypeError</failure></testcase><testcase classname="tests.test_reviewer" name="test_reviewer_run" time="0.002"><failure message="TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'">mock_llm = &lt;MagicMock name='get_llm()' id='1365222212912'&gt;
+
+    def test_reviewer_run(mock_llm):
+        reviewer = Reviewer()
+&gt;       state = AgentState(
+            user_request="Fix the bug",
+            relevant_files=["src/main.py"],
+            patch="diff content",
+            test_results="Tests passed",
+            iterations=0
+        )
+E       TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'
+
+tests\test_reviewer.py:16: TypeError</failure></testcase><testcase classname="tests.test_tester" name="test_tester_run" time="0.002"><failure message="TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'">mock_llm = &lt;MagicMock name='get_llm()' id='1365222329952'&gt;
+mock_subprocess = &lt;MagicMock name='run' id='1365222341328'&gt;
+
+    def test_tester_run(mock_llm, mock_subprocess):
+        tester = Tester()
+&gt;       state = AgentState(
+            user_request="Fix the bug",
+            relevant_files=["src/main.py"],
+            patch="diff content",
+            iterations=0
+        )
+E       TypeError: AgentState.__init__() got an unexpected keyword argument 'iterations'
+
+tests\test_tester.py:23: TypeError</failure></testcase></testsuite></testsuites>

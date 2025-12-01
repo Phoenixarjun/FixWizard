@@ -1,0 +1,15 @@
+{
+  "id": "medium_bug",
+  "description": "Fix a logic error in a calculator function where division by zero is not handled.",
+  "input_files": {
+    "src/utils/calc.py": "def divide(a, b):\n    return a / b"
+  },
+  "expectations": {
+    "file_exists": ["src/utils/calc.py"],
+    "content_contains": ["if b == 0", "raise ValueError"]
+  },
+  "constraints": {
+    "language": "python",
+    "difficulty": "medium"
+  }
+}

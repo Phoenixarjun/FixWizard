@@ -1,0 +1,220 @@
+[00:00:01.266] Server  LOG      ✓ Ready in 815ms
+[00:00:04.316] Server  LOG      ○ Compiling / ...
+[00:00:05.976] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="inter_5972bc34-module__OU16Qa__className"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:00:06.197] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dev" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="inter_5972bc34-module__OU16Qa__className"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:02:25.426] Server  LOG      ✓ Compiled in 130ms
+[00:04:28.665] Server  LOG      ✓ Compiled in 76ms
+[00:04:29.192] Browser ERROR   uncaughtError: ReferenceError: setModel is not defined
+[00:04:30.361] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:30.379] Server  LOG      ✓ Compiled in 101ms
+[00:07:07.168] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="inter_5972bc34-module__OU16Qa__className"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:10:06.541] Server  LOG      ✓ Compiled in 74ms
+[00:10:07.583] Server  LOG      ✓ Compiled in 77ms
+[00:10:39.787] Browser LOG     Starting task with request: def reverse_string(s):
+    return s
+ Model: gpt-4o
+[00:10:39.787] Browser LOG     Calling startTask API...
+[00:10:46.165] Browser LOG     Task started, Thread ID: 021b5d44-839e-481b-a0f9-f9f6df0d42d5
+[00:10:46.165] Browser LOG     Triggering task execution...
+[00:10:50.113] Browser LOG     Starting task with request: def reverse_string(s):
+    return s
+ Model: gemini-pro
+[00:10:50.113] Browser LOG     Calling startTask API...
+[00:10:52.786] Browser LOG     Starting task with request: def reverse_string(s):
+    return s
+ Model: gpt-4o
+[00:10:52.786] Browser LOG     Calling startTask API...
+[00:11:01.196] Browser LOG     Task execution triggered
+[00:11:01.196] Browser LOG     Fetching state for: 021b5d44-839e-481b-a0f9-f9f6df0d42d5
+[00:11:01.196] Browser LOG     Task started, Thread ID: 3c7d259f-c653-4720-9f64-8effaa38cc8f
+[00:11:01.196] Browser LOG     Triggering task execution...
+[00:11:01.196] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"021b5d44-839e-481b-a0f9-f9f6df0d42d5"}
+[00:11:01.196] Browser LOG     Task started, Thread ID: 17134f83-f905-4c76-885d-811c90b1b283
+[00:11:01.196] Browser LOG     Triggering task execution...
+[00:11:14.201] Browser LOG     Task execution triggered
+[00:11:14.201] Browser LOG     Fetching state for: 3c7d259f-c653-4720-9f64-8effaa38cc8f
+[00:11:27.204] Browser LOG     Task execution triggered
+[00:11:27.204] Browser LOG     Fetching state for: 17134f83-f905-4c76-885d-811c90b1b283
+[00:11:27.204] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"3c7d259f-c653-4720-9f64-8effaa38cc8f"}
+[00:11:27.204] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"17134f83-f905-4c76-885d-811c90b1b283"}
+[00:11:45.630] Browser LOG     Starting task with request: def reverse_string(s):
+    return s
+ Model: gpt-4o
+[00:11:45.630] Browser LOG     Calling startTask API...
+[00:11:46.009] Browser LOG     Task started, Thread ID: 10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2
+[00:11:46.009] Browser LOG     Triggering task execution...
+[00:11:58.199] Browser LOG     Task execution triggered
+[00:11:58.199] Browser LOG     Fetching state for: 10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2
+[00:11:58.199] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2"}
+[00:12:05.522] Browser LOG     Starting task with request: def reverse_string(s):
+    return s
+ Model: gpt-4o
+[00:12:05.522] Browser LOG     Calling startTask API...
+[00:12:05.522] Browser LOG     Task started, Thread ID: eea703b0-a117-4c5f-b59c-36a9cb0091b8
+[00:12:05.522] Browser LOG     Triggering task execution...
+[00:12:18.197] Browser LOG     Task execution triggered
+[00:12:18.197] Browser LOG     Fetching state for: eea703b0-a117-4c5f-b59c-36a9cb0091b8
+[00:12:18.197] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"eea703b0-a117-4c5f-b59c-36a9cb0091b8"}
+[00:14:17.966] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="inter_5972bc34-module__OU16Qa__className"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:14:44.712] Browser LOG     Starting task with request: def slow_sum(nums: list[int]) -> int:
+    total = 0
+    for n in nums:
+        for i in range(10000):  
+            total += n
+    return total
+ Model: gpt-4o
+[00:14:44.712] Browser LOG     Calling startTask API...
+[00:14:50.199] Browser LOG     Task started, Thread ID: d8393503-6237-47b2-811e-cd1d74eb2272
+[00:14:50.199] Browser LOG     Triggering task execution...
+[00:14:52.198] Browser LOG     Task execution triggered
+[00:14:52.198] Browser LOG     Fetching state for: d8393503-6237-47b2-811e-cd1d74eb2272
+[00:14:59.630] Browser LOG     Starting task with request: def slow_sum(nums: list[int]) -> int:
+    total = 0
+    for n in nums:
+        for i in range(10000):  
+            total += n
+    return total
+ Model: gpt-4o
+[00:14:59.631] Browser LOG     Calling startTask API...
+[00:15:02.191] Browser LOG     Received state: {"detail":"Thread not found"}
+[00:15:06.199] Browser LOG     Task started, Thread ID: 3bdf081d-9a6b-4ecc-988b-032d2b19182a
+[00:15:06.199] Browser LOG     Triggering task execution...
+[00:15:21.197] Browser LOG     Task execution triggered
+[00:15:21.197] Browser LOG     Fetching state for: 3bdf081d-9a6b-4ecc-988b-032d2b19182a
+[00:15:21.197] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"3bdf081d-9a6b-4ecc-988b-032d2b19182a"}
