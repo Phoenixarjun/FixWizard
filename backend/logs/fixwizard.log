@@ -272,3 +272,6 @@
 2025-12-02 12:43:52,000 - src.agents.reviewer - INFO - Reviewer Agent invoked
 2025-12-02 12:43:52,452 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
 2025-12-02 12:43:52,454 - src.agents.reviewer - ERROR - Reviewer failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-02 12:44:26,619 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-12-02 12:44:26,639 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 12:44:27,421 - crewai.cli.config - INFO - Using config path: C:\Users\Asus\.config\crewai\settings.json
