@@ -1,6 +1,25 @@
-[00:00:01.266] Server  LOG      ✓ Ready in 815ms
-[00:00:04.316] Server  LOG      ○ Compiling / ...
-[00:00:05.976] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:00:01.239] Server  LOG     
+[00:00:01.240] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.240] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.241] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.241] Server  LOG     
+[00:00:01.241] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.241] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.242] Server  LOG     
+[00:00:01.465] Server  LOG      ✓ Ready in 1004ms
+[00:00:07.427] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:07.785] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:07.785] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:07.785] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764658640497}
+[00:05:42.295] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764658975003}
+[00:05:43.620] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dev color: rgb(120, 120, 120) color: inherit {"dp":"/dev","o":"http://localhost:3000/dev","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764658976327}
+[00:05:53.205] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764658985918}
+[00:05:55.128] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764658987832}
+[00:07:54.145] Server  LOG      ✓ Compiled in 116ms
+[00:08:08.513] Server  LOG      ✓ Compiled in 75ms
+[00:09:04.459] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -10,32 +29,49 @@
 
 It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-%s%s https://react.dev/link/hydration-mismatch 
+https://react.dev/link/hydration-mismatch
 
   ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <RootLayout>
-                        <html lang="en">
-                          <body
-                            className="inter_5972bc34-module__OU16Qa__className"
--                           cz-shortcut-listen="true"
-                          >
+    <SegmentViewNode type="page" pagePath="dashboard/...">
+      <SegmentTrieNode>
+      <ClientPageRoot Component={function DashboardPage} serverProvidedParams={{...}}>
+        <DashboardPage params={Promise} searchParams={Promise}>
+          <div className="min-h-scre...">
+            <div className="max-w-7xl ...">
+              <div>
+              <div className="grid grid-...">
+                <div className="lg:col-spa...">
+                  <Card>
+                  <Card className="bg-card bo...">
+                    <div data-slot="card" className="text-card-...">
+                      <CardHeader>
+                      <CardContent>
+                        <div data-slot="card-content" className="px-6">
+                          <div className="space-y-3">
+                            <div>
+                            <div className="flex items...">
+                              <span>
+                              <span className="text-sm text-foreground">
++                               12:36:16
+-                               12:36:16 pm
+                            ...
                   ...
+                ...
+    ...
 
-[00:00:06.197] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:09:04.677] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:04.677] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:09:04.677] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:09:04.677] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659177321}
+[00:09:04.677] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659177321}
+[00:09:08.384] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659181094}
+[00:09:10.418] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659183128}
+[00:09:16.350] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:16.350] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/docs","route":"/docs"}
+[00:09:16.350] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/docs color: rgb(120, 120, 120) color: inherit {"dp":"/docs","o":"http://localhost:3000/docs","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659189053}
+[00:09:37.150] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dev color: rgb(120, 120, 120) color: inherit {"dp":"/dev","o":"http://localhost:3000/dev","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659209855}
+[00:09:40.750] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659213454}
+[00:16:20.056] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -45,7 +81,7 @@ It can also happen if the client has a browser extension installed which messes 
 
 It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-%s%s https://react.dev/link/hydration-mismatch 
+https://react.dev/link/hydration-mismatch
 
   ...
     <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
@@ -53,7 +89,7 @@ It can also happen if the client has a browser extension installed which messes 
         <ReplaySsrOnlyErrors>
         <DevRootHTTPAccessFallbackBoundary>
           <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/dev" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard" notFound={<NotAllowedRootHTTPFallbackError>} ...>
               <RedirectBoundary>
                 <RedirectErrorBoundary router={{...}}>
                   <Head>
@@ -62,20 +98,34 @@ It can also happen if the client has a browser extension installed which messes 
                       <SegmentTrieNode>
                       <link>
                       <script>
+                      <script>
+                      <script>
                       <RootLayout>
-                        <html lang="en">
+                        <html lang="en" className="dark">
                           <body
-                            className="inter_5972bc34-module__OU16Qa__className"
+                            className="inter_5901b7c6-module__ec5Qua__variable geist_mono_d6617093-module__z61v7q__var..."
 -                           cz-shortcut-listen="true"
                           >
+                            <Navbar>
+                            ...
+                              <div data-slot="card-content" className="px-6">
+                                <div className="space-y-3">
+                                  <div>
+                                  <div className="flex items...">
+                                    <span>
+                                    <span className="text-sm text-foreground">
++                                     12:43:32
+-                                     12:36:16 pm
+                                  ...
+                            ...
                   ...
 
-[00:02:25.426] Server  LOG      ✓ Compiled in 130ms
-[00:04:28.665] Server  LOG      ✓ Compiled in 76ms
-[00:04:29.192] Browser ERROR   uncaughtError: ReferenceError: setModel is not defined
-[00:04:30.361] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:04:30.379] Server  LOG      ✓ Compiled in 101ms
-[00:07:07.168] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:16:20.056] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:20.056] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:16:20.056] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:16:20.056] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659612727}
+[00:16:20.056] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659612727}
+[00:16:22.601] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -85,79 +135,51 @@ It can also happen if the client has a browser extension installed which messes 
 
 It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-%s%s https://react.dev/link/hydration-mismatch 
+https://react.dev/link/hydration-mismatch
 
   ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <RootLayout>
-                        <html lang="en">
-                          <body
-                            className="inter_5972bc34-module__OU16Qa__className"
--                           cz-shortcut-listen="true"
-                          >
+    <SegmentViewNode type="page" pagePath="dashboard/...">
+      <SegmentTrieNode>
+      <ClientPageRoot Component={function DashboardPage} serverProvidedParams={{...}}>
+        <DashboardPage params={Promise} searchParams={Promise}>
+          <div className="min-h-scre...">
+            <div className="max-w-7xl ...">
+              <div>
+              <div className="grid grid-...">
+                <div className="lg:col-spa...">
+                  <Card>
+                  <Card className="bg-card bo...">
+                    <div data-slot="card" className="text-card-...">
+                      <CardHeader>
+                      <CardContent>
+                        <div data-slot="card-content" className="px-6">
+                          <div className="space-y-3">
+                            <div>
+                            <div className="flex items...">
+                              <span>
+                              <span className="text-sm text-foreground">
++                               12:43:35
+-                               12:36:16 pm
+                            ...
                   ...
+                ...
+    ...
 
-[00:10:06.541] Server  LOG      ✓ Compiled in 74ms
-[00:10:07.583] Server  LOG      ✓ Compiled in 77ms
-[00:10:39.787] Browser LOG     Starting task with request: def reverse_string(s):
-    return s
- Model: gpt-4o
-[00:10:39.787] Browser LOG     Calling startTask API...
-[00:10:46.165] Browser LOG     Task started, Thread ID: 021b5d44-839e-481b-a0f9-f9f6df0d42d5
-[00:10:46.165] Browser LOG     Triggering task execution...
-[00:10:50.113] Browser LOG     Starting task with request: def reverse_string(s):
-    return s
- Model: gemini-pro
-[00:10:50.113] Browser LOG     Calling startTask API...
-[00:10:52.786] Browser LOG     Starting task with request: def reverse_string(s):
-    return s
- Model: gpt-4o
-[00:10:52.786] Browser LOG     Calling startTask API...
-[00:11:01.196] Browser LOG     Task execution triggered
-[00:11:01.196] Browser LOG     Fetching state for: 021b5d44-839e-481b-a0f9-f9f6df0d42d5
-[00:11:01.196] Browser LOG     Task started, Thread ID: 3c7d259f-c653-4720-9f64-8effaa38cc8f
-[00:11:01.196] Browser LOG     Triggering task execution...
-[00:11:01.196] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"021b5d44-839e-481b-a0f9-f9f6df0d42d5"}
-[00:11:01.196] Browser LOG     Task started, Thread ID: 17134f83-f905-4c76-885d-811c90b1b283
-[00:11:01.196] Browser LOG     Triggering task execution...
-[00:11:14.201] Browser LOG     Task execution triggered
-[00:11:14.201] Browser LOG     Fetching state for: 3c7d259f-c653-4720-9f64-8effaa38cc8f
-[00:11:27.204] Browser LOG     Task execution triggered
-[00:11:27.204] Browser LOG     Fetching state for: 17134f83-f905-4c76-885d-811c90b1b283
-[00:11:27.204] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"3c7d259f-c653-4720-9f64-8effaa38cc8f"}
-[00:11:27.204] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"17134f83-f905-4c76-885d-811c90b1b283"}
-[00:11:45.630] Browser LOG     Starting task with request: def reverse_string(s):
-    return s
- Model: gpt-4o
-[00:11:45.630] Browser LOG     Calling startTask API...
-[00:11:46.009] Browser LOG     Task started, Thread ID: 10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2
-[00:11:46.009] Browser LOG     Triggering task execution...
-[00:11:58.199] Browser LOG     Task execution triggered
-[00:11:58.199] Browser LOG     Fetching state for: 10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2
-[00:11:58.199] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"10f4a4c1-58c9-4ac7-8b76-abf1957ae3a2"}
-[00:12:05.522] Browser LOG     Starting task with request: def reverse_string(s):
-    return s
- Model: gpt-4o
-[00:12:05.522] Browser LOG     Calling startTask API...
-[00:12:05.522] Browser LOG     Task started, Thread ID: eea703b0-a117-4c5f-b59c-36a9cb0091b8
-[00:12:05.522] Browser LOG     Triggering task execution...
-[00:12:18.197] Browser LOG     Task execution triggered
-[00:12:18.197] Browser LOG     Fetching state for: eea703b0-a117-4c5f-b59c-36a9cb0091b8
-[00:12:18.197] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"eea703b0-a117-4c5f-b59c-36a9cb0091b8"}
-[00:14:17.966] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[00:16:22.601] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:22.601] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:16:22.601] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:16:22.601] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659615287}
+[00:16:22.601] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659615288}
+[00:17:15.061] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:15.061] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:15.061] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:15.061] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:15.061] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:17.060] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:19.060] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:20.110] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:21.729] Browser WARN    API call to /fixwizard/state?thread_id=d8e7eb8a-5b12-4834-ad5c-48d4140b6406 failed, using fallback data. Error: {}
+[00:17:22.469] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
 - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
@@ -167,54 +189,38 @@ It can also happen if the client has a browser extension installed which messes 
 
 It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-%s%s https://react.dev/link/hydration-mismatch 
+https://react.dev/link/hydration-mismatch
 
   ...
-    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
-      <AppDevOverlayErrorBoundary globalError={[...]}>
-        <ReplaySsrOnlyErrors>
-        <DevRootHTTPAccessFallbackBoundary>
-          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
-            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
-              <RedirectBoundary>
-                <RedirectErrorBoundary router={{...}}>
-                  <Head>
-                  <__next_root_layout_boundary__>
-                    <SegmentViewNode type="layout" pagePath="layout.tsx">
-                      <SegmentTrieNode>
-                      <link>
-                      <script>
-                      <RootLayout>
-                        <html lang="en">
-                          <body
-                            className="inter_5972bc34-module__OU16Qa__className"
--                           cz-shortcut-listen="true"
-                          >
+    <SegmentViewNode type="page" pagePath="dashboard/...">
+      <SegmentTrieNode>
+      <ClientPageRoot Component={function DashboardPage} serverProvidedParams={{...}}>
+        <DashboardPage params={Promise} searchParams={Promise}>
+          <div className="min-h-scre...">
+            <div className="max-w-7xl ...">
+              <div>
+              <div className="grid grid-...">
+                <div className="lg:col-spa...">
+                  <Card>
+                  <Card className="bg-card bo...">
+                    <div data-slot="card" className="text-card-...">
+                      <CardHeader>
+                      <CardContent>
+                        <div data-slot="card-content" className="px-6">
+                          <div className="space-y-3">
+                            <div>
+                            <div className="flex items...">
+                              <span>
+                              <span className="text-sm text-foreground">
++                               12:44:34
+-                               12:36:16 pm
+                            ...
                   ...
+                ...
+    ...
 
-[00:14:44.712] Browser LOG     Starting task with request: def slow_sum(nums: list[int]) -> int:
-    total = 0
-    for n in nums:
-        for i in range(10000):  
-            total += n
-    return total
- Model: gpt-4o
-[00:14:44.712] Browser LOG     Calling startTask API...
-[00:14:50.199] Browser LOG     Task started, Thread ID: d8393503-6237-47b2-811e-cd1d74eb2272
-[00:14:50.199] Browser LOG     Triggering task execution...
-[00:14:52.198] Browser LOG     Task execution triggered
-[00:14:52.198] Browser LOG     Fetching state for: d8393503-6237-47b2-811e-cd1d74eb2272
-[00:14:59.630] Browser LOG     Starting task with request: def slow_sum(nums: list[int]) -> int:
-    total = 0
-    for n in nums:
-        for i in range(10000):  
-            total += n
-    return total
- Model: gpt-4o
-[00:14:59.631] Browser LOG     Calling startTask API...
-[00:15:02.191] Browser LOG     Received state: {"detail":"Thread not found"}
-[00:15:06.199] Browser LOG     Task started, Thread ID: 3bdf081d-9a6b-4ecc-988b-032d2b19182a
-[00:15:06.199] Browser LOG     Triggering task execution...
-[00:15:21.197] Browser LOG     Task execution triggered
-[00:15:21.197] Browser LOG     Fetching state for: 3bdf081d-9a6b-4ecc-988b-032d2b19182a
-[00:15:21.197] Browser LOG     Received state: {"current_step":0,"history":[],"plan":"Error generating plan. Please check logs.","status":"error","thread_id":"3bdf081d-9a6b-4ecc-988b-032d2b19182a"}
+[00:17:22.469] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:22.470] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:17:22.470] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:17:22.470] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659675138}
+[00:17:22.470] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.3.1","sv":"0.1.3","ts":1764659675138}

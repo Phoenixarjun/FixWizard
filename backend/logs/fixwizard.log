@@ -230,3 +230,45 @@
 2025-12-01 21:51:22,080 - src.agents.reviewer - INFO - Reviewer Agent invoked
 2025-12-01 21:51:22,988 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
 2025-12-01 21:51:22,990 - src.agents.reviewer - ERROR - Reviewer failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-12-01 21:52:52,843 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-12-01 21:52:52,866 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-01 21:52:53,681 - crewai.cli.config - INFO - Using config path: C:\Users\Asus\.config\crewai\settings.json
+2025-12-02 12:37:02,159 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-12-02 12:37:02,421 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 12:37:09,404 - crewai.cli.config - INFO - Using config path: C:\Users\Asus\.config\crewai\settings.json
+2025-12-02 12:38:35,952 - src.memory.faiss_store - WARNING - Could not load sentence-transformers: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.. Using random embeddings (fallback).
+2025-12-02 12:38:35,970 - src.memory.faiss_store - WARNING - Could not load sentence-transformers: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.. Using random embeddings (fallback).
+2025-12-02 12:38:35,995 - src.agents.planner - INFO - Planner Agent invoked
+2025-12-02 12:38:36,586 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:38:36,587 - src.agents.planner - ERROR - Planner failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-02 12:38:36,588 - src.agents.analyst - INFO - Analyst Agent invoked
+2025-12-02 12:38:36,960 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:38:36,962 - src.agents.analyst - ERROR - Analyst failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-12-02 12:38:36,963 - src.agents.coder - INFO - Coder Agent invoked
+2025-12-02 12:38:37,362 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:38:37,363 - src.agents.coder - ERROR - Coder failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-02 12:38:37,364 - src.agents.tester - INFO - Tester Agent invoked
+2025-12-02 12:38:47,669 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-12-02 12:38:47,698 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 12:38:50,966 - src.agents.tester - INFO - Testing completed.
+2025-12-02 12:38:50,966 - src.agents.reviewer - INFO - Reviewer Agent invoked
+2025-12-02 12:38:51,396 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:38:51,397 - src.agents.reviewer - ERROR - Reviewer failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-02 12:43:37,936 - src.memory.faiss_store - WARNING - Could not load sentence-transformers: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.. Using random embeddings (fallback).
+2025-12-02 12:43:37,957 - src.memory.faiss_store - WARNING - Could not load sentence-transformers: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.. Using random embeddings (fallback).
+2025-12-02 12:43:37,987 - src.agents.planner - INFO - Planner Agent invoked
+2025-12-02 12:43:38,436 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:43:38,437 - src.agents.planner - ERROR - Planner failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-12-02 12:43:38,439 - src.agents.analyst - INFO - Analyst Agent invoked
+2025-12-02 12:43:38,802 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:43:38,802 - src.agents.analyst - ERROR - Analyst failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-12-02 12:43:38,804 - src.agents.coder - INFO - Coder Agent invoked
+2025-12-02 12:43:39,166 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:43:39,168 - src.agents.coder - ERROR - Coder failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}
+2025-12-02 12:43:39,168 - src.agents.tester - INFO - Tester Agent invoked
+2025-12-02 12:43:49,187 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-12-02 12:43:49,210 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-12-02 12:43:51,999 - src.agents.tester - INFO - Testing completed.
+2025-12-02 12:43:52,000 - src.agents.reviewer - INFO - Reviewer Agent invoked
+2025-12-02 12:43:52,452 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-02 12:43:52,454 - src.agents.reviewer - ERROR - Reviewer failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************_TUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}

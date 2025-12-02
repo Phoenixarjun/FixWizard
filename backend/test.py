@@ -2,7 +2,7 @@ import os
 from openai import OpenAI
 
 # Using the provided API key
-api_key = "sk-proj-vwgzKQNHKBpgkvkHIRBzifTIdoI9Y4LHyF_mMntVmTgoCP5L3PUF3NWZHZ09vinsQxgV4BTfZpT3B1bkFJ_cI1-HIfjKQEaekz3yRaA57B0nmpr8oezFSfQEHIXFitnpyAnb4pXTAqwiv_g67EATC5QTyfsAl"
+api_key = "sk-proj-B04o6xVSEnRRLxHbt2qC-ipb1LITdckQbINITm6136rDJew2NFYRwAd3BshmjVJ2icr5LQsgaGT3BIbkFJ9rwgQ55CBiri700iUEq94iJFZPJhQWEfnhpo1pCm5Fn86JDbnELQXccXqAPkaufp4tfhti_TUA"
 
 print(f"Testing OpenAI API with key: {api_key[:10]}...{api_key[-5:]}")
 

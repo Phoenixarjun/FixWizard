@@ -16,3 +16,31 @@ class StateResponse(BaseModel):
     plan: str
     current_step: int
     history: List[Dict[str, Any]]
+
+class LogEntry(BaseModel):
+    timestamp: str
+    level: str
+    agent: str
+    message: str
+
+class BenchmarkResult(BaseModel):
+    id: int
+    task: str
+    score: float
+    duration: str
+    status: str
+
+class Snapshot(BaseModel):
+    id: str
+    timestamp: str
+    description: str
+    size: str
+
+class CreateSnapshotRequest(BaseModel):
+    description: str
+
+class RunBenchmarkRequest(BaseModel):
+    task: str
+
+class SelectModelRequest(BaseModel):
+    model: str

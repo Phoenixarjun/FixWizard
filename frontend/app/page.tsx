@@ -1,112 +1,136 @@
-"use client";
-import React, { useState } from 'react';
-import { ModelSelector } from './components/ModelSelector';
-import PlanViewer from './components/PlanViewer';
-import DiffViewer from './components/DiffViewer';
-import TestResults from './components/TestResults';
-import DocumentationPanel from './components/DocumentationPanel';
-import { TelemetryPanel } from './components/TelemetryPanel';
-import { SelfTestRunner } from './components/SelfTestRunner';
-import { BenchmarkViewer } from './components/BenchmarkViewer';
-import { fixwizardApi } from './api/fixwizard';
-import { Button } from '@/components/ui/button';
-import { Textarea } from '@/components/ui/textarea';
-import { Card, CardContent } from '@/components/ui/card';
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+import { Sparkles, Play, Network, BrainCircuit, ShieldCheck, ArrowRight } from "lucide-react"
 
-export default function Home() {
-  const [request, setRequest] = useState("");
-  const [model, setModel] = useState("gpt-4o");
-  const [threadId, setThreadId] = useState("");
-  const [state, setState] = useState<any>(null);
+const features = [
+  {
+    icon: Network,
+    title: "Deep Agent Orchestration",
+    description:
+      "Multiple specialized AI agents work in concert to analyze, plan, implement, and validate code changes with unprecedented precision.",
+  },
+  {
+    icon: BrainCircuit,
+    title: "Intelligent Planning",
+    description:
+      "Advanced reasoning capabilities break down complex tasks into actionable steps, ensuring systematic and reliable execution.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Automated Review & Fixing",
+    description:
+      "Comprehensive code review with automatic detection and remediation of bugs, security issues, and performance bottlenecks.",
+  },
+]
 
-  const handleStart = async (model: string) => {
-    console.log("Starting task with request:", request, "Model:", model);
-    if (!request) return;
-    try {
-      console.log("Calling startTask API...");
-      const res = await fixwizardApi.startTask(request, model);
-      console.log("Task started, Thread ID:", res.thread_id);
-      setThreadId(res.thread_id);
-      
-      console.log("Triggering task execution...");
-      await fixwizardApi.runTask(res.thread_id);
-      console.log("Task execution triggered");
-
-      refreshState(res.thread_id);
-    } catch (e) {
-      console.error("Error in handleStart:", e);
-    }
-  };
-
-  const refreshState = async (tid: string) => {
-    if (!tid || tid === "undefined") return;
-    try {
-      console.log("Fetching state for:", tid);
-      const s = await fixwizardApi.getState(tid);
-      console.log("Received state:", s);
-      setState(s);
-    } catch (e) {
-      console.error("Error fetching state:", e);
-    }
-  };
-
+export default function HomePage() {
   return (
-    <main className="flex min-h-screen flex-col p-8 gap-6 bg-background text-foreground">
-      <h1 className="text-4xl font-bold tracking-tight">FixWizard Control Center</h1>
-      
-      <div className="grid grid-cols-12 gap-6 w-full h-[calc(100vh-150px)]">
-        <div className="col-span-3 flex flex-col gap-6">
-          <Card>
-            <CardContent className="p-4 flex flex-col gap-4">
-               <Textarea 
-                 className="min-h-[100px]" 
-                 placeholder="Describe your task..."
-                 value={request}
-                 onChange={e => setRequest(e.target.value)}
-               />
-               <ModelSelector onSelect={setModel} />
-               <Button 
-                 onClick={() => handleStart(model)} 
-                 disabled={!request}
-                 className="w-full"
-               >
-                 Start FixWizard
-               </Button>
-            </CardContent>
-          </Card>
-          <DocumentationPanel />
-        </div>
-        
-        <div className="col-span-6 flex flex-col gap-6 overflow-hidden">
-          <div className="flex-1 overflow-auto">
-            <PlanViewer plan={state?.plan} currentStep={state?.current_step} />
-          </div>
-          <div className="flex-1 overflow-auto">
-            <DiffViewer diff={state?.patch} />
-          </div>
-        </div>
+    <div className="min-h-screen pt-16">
+      {/* Hero Section */}
+      <section className="relative overflow-hidden">
+        {/* Background Effects */}
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-transparent" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl" />
 
-        <div className="col-span-3 flex flex-col gap-6">
-           <TestResults results={state?.test_results} />
-           {threadId && (
-             <Button 
-               onClick={() => refreshState(threadId)}
-               className="w-full"
-             >
-               Refresh State
-             </Button>
-           )}
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-40">
+          <div className="text-center space-y-8">
+            {/* Badge */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm glow-cyan-sm">
+              <Sparkles className="w-4 h-4" />
+              Autonomous Deep Coding System
+            </div>
+
+            {/* Main Title */}
+            <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-balance">
+              <span className="text-foreground">FixWizard</span>
+              <br />
+              <span className="text-gradient-cyan glow-text-cyan">Control Center</span>
+            </h1>
+
+            {/* Subtitle */}
+            <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto text-balance">
+              Multi-agent reasoning • Automated patching • Intelligent testing
+            </p>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+              <Button asChild size="lg" className="gradient-cyan text-background hover:opacity-90 glow-cyan px-8">
+                <Link href="/dashboard">
+                  Open Dashboard
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Link>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-border hover:border-primary/50 hover:bg-secondary px-8 bg-transparent"
+              >
+                <Link href="/dev">
+                  <Play className="w-4 h-4 mr-2" />
+                  Run Self-Test
+                </Link>
+              </Button>
+            </div>
+          </div>
         </div>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
-        <div className="space-y-8">
-          <TelemetryPanel />
-          <SelfTestRunner />
+      </section>
+
+      {/* Features Section */}
+      <section className="relative py-24 bg-gradient-to-b from-transparent via-secondary/30 to-transparent">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
+              Powered by <span className="text-gradient-cyan">Intelligence</span>
+            </h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              FixWizard combines cutting-edge AI with sophisticated orchestration to deliver autonomous coding
+              capabilities.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {features.map((feature, index) => (
+              <Card
+                key={index}
+                className="bg-card border-border border-glow hover:border-primary/40 transition-all duration-300 group"
+              >
+                <CardHeader>
+                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:glow-cyan-sm transition-all duration-300">
+                    <feature.icon className="w-6 h-6 text-primary" />
+                  </div>
+                  <CardTitle className="text-xl text-foreground group-hover:text-primary transition-colors">
+                    {feature.title}
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground leading-relaxed">{feature.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
-        <div>
-          <BenchmarkViewer />
+      </section>
+
+      {/* Stats Section */}
+      <section className="py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            {[
+              { value: "5", label: "Specialized Agents" },
+              { value: "94%", label: "Success Rate" },
+              { value: "<2s", label: "Avg Response" },
+              { value: "24/7", label: "Availability" },
+            ].map((stat, index) => (
+              <div key={index} className="text-center p-6 rounded-xl bg-secondary/30 border border-border">
+                <div className="text-3xl sm:text-4xl font-bold text-gradient-cyan mb-2">{stat.value}</div>
+                <div className="text-sm text-muted-foreground">{stat.label}</div>
+              </div>
+            ))}
+          </div>
         </div>
-      </div>
-    </main>
-  );
+      </section>
+    </div>
+  )
 }

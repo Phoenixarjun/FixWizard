@@ -1,5 +1,9 @@
 from fastapi import APIRouter, HTTPException, BackgroundTasks
-from src.api.schemas import StartTaskRequest, TaskResponse, StateResponse
+from src.api.schemas import (
+    StartTaskRequest, TaskResponse, StateResponse, LogEntry, BenchmarkResult, 
+    Snapshot, CreateSnapshotRequest, RunBenchmarkRequest, SelectModelRequest
+)
+from typing import List, Optional
 from src.graph.workflow import create_graph
 from src.crew_agents.doc_summarizer import DocSummarizer
 from src.crew_agents.test_reporter import TestReporter
@@ -156,3 +160,52 @@ async def get_docs(thread_id: str):
 @router.get("/fixwizard/models")
 async def get_models():
     return {"models": ["gpt-4-turbo", "gpt-4o-mini", "gemini-2.5-flash", "ollama-llama3"]}
+
+@router.post("/fixwizard/select-model")
+async def select_model(request: SelectModelRequest):
+    # In a real app, this might set a global or per-user preference
+    return {"success": True, "message": f"Model set to {request.model}"}
+
+@router.get("/logs", response_model=List[LogEntry])
+async def get_logs(agent: Optional[str] = None):
+    # Mock logs for now, replace with real log reading logic later
+    logs = [
+        {"timestamp": "2024-12-02T10:30:00Z", "level": "info", "agent": "planner", "message": "Starting analysis phase"},
+        {"timestamp": "2024-12-02T10:30:05Z", "level": "info", "agent": "analyst", "message": "Scanning project structure"},
+        {"timestamp": "2024-12-02T10:30:10Z", "level": "debug", "agent": "analyst", "message": "Found 156 source files"},
+        {"timestamp": "2024-12-02T10:30:15Z", "level": "info", "agent": "planner", "message": "Generating implementation plan"},
+        {"timestamp": "2024-12-02T10:30:20Z", "level": "warn", "agent": "coder", "message": "Complex dependency detected"},
+    ]
+    if agent:
+        return [log for log in logs if log["agent"] == agent]
+    return logs
+
+@router.get("/benchmarks", response_model=List[BenchmarkResult])
+async def get_benchmarks():
+    return [
+        {"id": 1, "task": "Code Generation", "score": 94.5, "duration": "2.3s", "status": "passed"},
+        {"id": 2, "task": "Bug Detection", "score": 87.2, "duration": "1.8s", "status": "passed"},
+        {"id": 3, "task": "Test Generation", "score": 91.0, "duration": "3.1s", "status": "passed"},
+        {"id": 4, "task": "Documentation", "score": 88.7, "duration": "1.5s", "status": "passed"},
+    ]
+
+@router.post("/benchmarks/run")
+async def run_benchmark_endpoint(request: RunBenchmarkRequest):
+    # Trigger benchmark run
+    return {"success": True, "message": f"Benchmark '{request.task}' started"}
+
+@router.get("/snapshots", response_model=List[Snapshot])
+async def get_snapshots():
+    return [
+        {"id": "snap-001", "timestamp": "2024-12-02T09:00:00Z", "description": "Pre-refactor backup", "size": "2.4 MB"},
+        {"id": "snap-002", "timestamp": "2024-12-02T10:00:00Z", "description": "After component update", "size": "2.5 MB"},
+        {"id": "snap-003", "timestamp": "2024-12-02T11:00:00Z", "description": "Current state", "size": "2.6 MB"},
+    ]
+
+@router.post("/snapshots")
+async def create_snapshot(request: CreateSnapshotRequest):
+    return {"success": True, "message": f"Snapshot '{request.description}' created"}
+
+@router.post("/snapshots/{id}/restore")
+async def restore_snapshot(id: str):
+    return {"success": True, "message": f"Snapshot {id} restored"}

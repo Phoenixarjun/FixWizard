@@ -1,76 +1,177 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "tw-animate-css";
 
-@layer base {
-  :root {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    
-    --primary: 263.4 70% 50.4%;
-    --primary-foreground: 210 40% 98%;
-    
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
-    
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 240 4.9% 83.9%;
-    
-    --radius: 0.5rem;
-  }
+@custom-variant dark (&:is(.dark *));
 
-  .dark {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    
-    --primary: 263.4 70% 50.4%;
-    --primary-foreground: 210 40% 98%;
-    
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    
-    --accent: 240 3.7% 15.9%;
-    --accent-foreground: 0 0% 98%;
-    
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 240 4.9% 83.9%;
-  }
+/* FixWizard dark theme with cyan accents */
+:root {
+  --background: #0a0f15;
+  --foreground: #e4e8ef;
+  --card: #0d1420;
+  --card-foreground: #e4e8ef;
+  --popover: #0d1420;
+  --popover-foreground: #e4e8ef;
+  --primary: #00eaff;
+  --primary-foreground: #0a0f15;
+  --secondary: #1a2332;
+  --secondary-foreground: #e4e8ef;
+  --muted: #151d2a;
+  --muted-foreground: #8b95a5;
+  --accent: #0ff;
+  --accent-foreground: #0a0f15;
+  --destructive: #ff4757;
+  --destructive-foreground: #ffffff;
+  --border: #1e2a3a;
+  --input: #1a2332;
+  --ring: #00eaff;
+  --chart-1: #00eaff;
+  --chart-2: #00d4aa;
+  --chart-3: #00b8d4;
+  --chart-4: #00a5c4;
+  --chart-5: #0091b4;
+  --radius: 0.625rem;
+  --sidebar: #0d1420;
+  --sidebar-foreground: #e4e8ef;
+  --sidebar-primary: #00eaff;
+  --sidebar-primary-foreground: #0a0f15;
+  --sidebar-accent: #1a2332;
+  --sidebar-accent-foreground: #e4e8ef;
+  --sidebar-border: #1e2a3a;
+  --sidebar-ring: #00eaff;
+}
+
+.dark {
+  --background: #0a0f15;
+  --foreground: #e4e8ef;
+  --card: #0d1420;
+  --card-foreground: #e4e8ef;
+  --popover: #0d1420;
+  --popover-foreground: #e4e8ef;
+  --primary: #00eaff;
+  --primary-foreground: #0a0f15;
+  --secondary: #1a2332;
+  --secondary-foreground: #e4e8ef;
+  --muted: #151d2a;
+  --muted-foreground: #8b95a5;
+  --accent: #0ff;
+  --accent-foreground: #0a0f15;
+  --destructive: #ff4757;
+  --destructive-foreground: #ffffff;
+  --border: #1e2a3a;
+  --input: #1a2332;
+  --ring: #00eaff;
+  --chart-1: #00eaff;
+  --chart-2: #00d4aa;
+  --chart-3: #00b8d4;
+  --chart-4: #00a5c4;
+  --chart-5: #0091b4;
+  --sidebar: #0d1420;
+  --sidebar-foreground: #e4e8ef;
+  --sidebar-primary: #00eaff;
+  --sidebar-primary-foreground: #0a0f15;
+  --sidebar-accent: #1a2332;
+  --sidebar-accent-foreground: #e4e8ef;
+  --sidebar-border: #1e2a3a;
+  --sidebar-ring: #00eaff;
+}
+
+@theme inline {
+  --font-sans: "Inter", "Inter Fallback", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
 }
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+  }
+}
+
+/* FixWizard custom utility classes */
+@layer utilities {
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.3), 0 0 40px rgba(0, 234, 255, 0.1);
+  }
+
+  .glow-cyan-sm {
+    box-shadow: 0 0 10px rgba(0, 234, 255, 0.2);
+  }
+
+  .glow-text-cyan {
+    text-shadow: 0 0 10px rgba(0, 234, 255, 0.5), 0 0 20px rgba(0, 234, 255, 0.3);
+  }
+
+  .border-glow {
+    border-color: rgba(0, 234, 255, 0.3);
+    box-shadow: 0 0 10px rgba(0, 234, 255, 0.1), inset 0 0 10px rgba(0, 234, 255, 0.05);
+  }
+
+  .gradient-cyan {
+    background: linear-gradient(135deg, #00eaff 0%, #0ff 100%);
+  }
+
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, #00eaff 0%, #0ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
